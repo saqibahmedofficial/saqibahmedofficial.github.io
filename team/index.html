@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080a0e">
+<title>Team Guide | Saqib Ahmed</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+.tg-hero{padding:80px 0 30px}
+.tg-hero h1{font:800 clamp(40px,5.5vw,66px)/1.04 Manrope;letter-spacing:-3px;margin:18px 0 14px}
+.tg-search{position:sticky;top:82px;z-index:40;padding:18px 0 14px}
+.tg-search:before{content:"";position:absolute;inset:0 calc(50% - 50vw);z-index:-1;background:#080a0ee8;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.tg-box{position:relative}
+.tg-box svg{position:absolute;left:20px;top:50%;transform:translateY(-50%);width:20px;height:20px;color:#8f9aa8;pointer-events:none}
+.tg-box input{width:100%;background:#11161e;border:1px solid #ffffff2a;border-radius:12px;color:#fff;font-size:16px;padding:18px 110px 18px 54px;outline:none;transition:.2s}
+.tg-box input:focus{border-color:var(--orange);box-shadow:0 0 0 4px #ff713822}
+.tg-box input::placeholder{color:#7d8896}
+.tg-box input::-webkit-search-cancel-button{-webkit-appearance:none;display:none}
+.tg-kbd{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:10px;color:#8f9aa8;border:1px solid #ffffff25;border-radius:6px;padding:3px 8px}
+.tg-clear{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:#ffffff14;border:0;color:#fff;border-radius:6px;padding:5px 10px;font-size:11px;cursor:pointer;display:none}
+.tg-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tg-chip{background:transparent;border:1px solid #ffffff22;color:#c0c7d1;border-radius:30px;padding:6px 12px;font-size:11px;cursor:pointer;transition:.2s}
+.tg-chip:hover{border-color:#ffffff55;color:#fff}
+.tg-chip.on{background:var(--orange);border-color:var(--orange);color:#130d0a;font-weight:700}
+.tg-meta{margin:22px 0 0;font-size:12px;color:var(--muted)}
+.tg-meta b{color:#fff}
+.tg-group{padding:34px 0 10px;border-bottom:1px solid var(--line)}
+.tg-group h2{font:800 clamp(24px,2.6vw,32px) Manrope;letter-spacing:-1px;margin:0 0 16px;display:flex;align-items:center;gap:12px}
+.tg-group h2 small{font:600 11px 'DM Sans';color:var(--orange);border:1px solid #ff713855;border-radius:20px;padding:2px 9px;letter-spacing:0}
+.tg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 34px}
+.tg-link{display:flex;align-items:flex-start;gap:10px;padding:9px 0;color:#7fb6ff;font-size:14px;line-height:1.45;border-bottom:1px dashed transparent}
+.tg-link:hover .tg-t{color:#fff;text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:4px}
+.tg-link.pending{color:#9aa3af;cursor:default}
+.tg-badge{flex:none;margin-top:2px;font-size:8.5px;font-weight:800;letter-spacing:1px;border-radius:4px;padding:2px 5px}
+.tg-badge.doc{background:#258bff22;color:#6fb0ff;border:1px solid #258bff55}
+.tg-badge.sheet{background:#22c55e1f;color:#5fdc8d;border:1px solid #22c55e55}
+.tg-badge.link{background:#ffffff12;color:#c0c7d1;border:1px solid #ffffff30}
+.tg-badge.soon{background:#ff71381a;color:#ffa37b;border:1px solid #ff713850}
+.tg-link mark{background:#ff713833;color:#fff;border-radius:3px;padding:0 2px}
+.tg-related{margin-top:6px;font-size:11px;color:var(--orange);letter-spacing:1.6px;font-weight:700}
+.tg-empty{display:none;text-align:center;padding:70px 20px;color:var(--muted)}
+.tg-empty strong{display:block;font:800 24px Manrope;color:#fff;margin-bottom:6px}
+@media(max-width:900px){.tg-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.tg-search{top:70px}.tg-grid{grid-template-columns:1fr}.tg-kbd{display:none}.tg-box input{padding-right:70px}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+  <header class="header">
+    <a class="brand" href="../index.html">SAQIB<b>.</b></a>
+    <nav class="nav" style="display:flex;position:static;padding:0;background:none;border:0;flex-direction:row"><a class="contact" href="../index.html">Main website ↗</a></nav>
+  </header>
+
+  <main>
+    <section class="tg-hero">
+      <p class="eyebrow">TEAM GUIDE</p>
+      <h1>SEO team <span class="gradient">playbook.</span></h1>
+      <p class="lead">Step-by-step guides, SOPs and sheets for the team. Search for what you need or browse by category.</p>
+    </section>
+
+    <div class="tg-search">
+      <div class="tg-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" placeholder="Search guides… e.g. how to change existing content" aria-label="Search guides">
+        <span class="tg-kbd" id="kbd">Press /</span>
+        <button class="tg-clear" id="clear" type="button">Clear</button>
+      </div>
+      <div class="tg-chips" id="chips"></div>
+    </div>
+
+    <p class="tg-meta" id="meta"></p>
+    <div id="list"></div>
+    <div class="tg-empty" id="empty"><strong>No guide found</strong>Try different words, e.g. “guest post”, “keyword”, “WordPress”.</div>
+  </main>
+
+  <footer class="footer" style="margin-top:60px"><span>© <span data-year></span> Saqib Ahmed · Team Guide</span><a href="#top">Back to top ↑</a></footer>
+</div>
+
+<script src="links.js"></script>
+<script>
+(function(){
+  const data = (typeof TEAM_LINKS !== "undefined" ? TEAM_LINKS : []).map((d,i)=>({...d,i}));
+  const $ = id => document.getElementById(id);
+  const q=$("q"), list=$("list"), chips=$("chips"), meta=$("meta"), empty=$("empty"), clear=$("clear"), kbd=$("kbd");
+  document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
+
+  /* ---- words that mean the same thing (add more groups any time) ---- */
+  const SYN = [
+    ["change","rewrite","update","edit","modify","refresh","improve","revise","fix","optimize","optimise"],
+    ["read","review","check","analyse","analyze","audit","understand","evaluate","vet"],
+    ["find","search","discover","get","look","source","research","identify"],
+    ["domain","site","website","prospect","blog","publisher"],
+    ["guest","guestpost","outreach","backlink","link","linkbuilding"],
+    ["content","copy","text","article","blog","writing"],
+    ["write","create","make","draft","build"],
+    ["page","landing","url"],
+    ["niche","relevant","industry","related"],
+    ["keyword","kw","term","query"],
+    ["report","reporting","dashboard","tracking","track"],
+    ["meta","title","description","tag"],
+    ["index","indexing","indexed","crawl","gsc","console"],
+    ["speed","performance","cwv","vitals","pagespeed"],
+    ["wordpress","wp","elementor","yoast"],
+    ["sheet","spreadsheet","tracker","list","excel"],
+    ["doc","document","guide","sop","process"],
+    ["existing","old","current","live","published"]
+  ];
+  const STOP = new Set("how to the a an of for in on with and or do i we my our is are can what which new".split(" "));
+  const stem = w => w.replace(/(ing|ings|ed|es|s)$/,"").replace(/(.)\1$/,"$1") || w;
+  const norm = s => (s||"").toLowerCase().replace(/[^a-z0-9\s-]/g," ").replace(/-/g," ");
+  const synMap = new Map();
+  SYN.forEach(g=>{const st=g.map(stem);st.forEach(w=>synMap.set(w,new Set([...(synMap.get(w)||[]),...st])));});
+  const expand = w => synMap.get(w) || new Set([w]);
+
+  data.forEach(d=>{
+    d.words = norm(d.title+" "+(d.tags||"")+" "+d.category).split(/\s+/).filter(Boolean).map(stem);
+    d.titleWords = norm(d.title).split(/\s+/).filter(Boolean).map(stem);
+    const u=(d.url||"").trim(); d.url=u;
+    d.type = !u ? "soon" : /docs\.google\.com\/spreadsheets|sheets\.google/.test(u) ? "sheet" : /docs\.google\.com\/(document|presentation)|drive\.google/.test(u) ? "doc" : "link";
+  });
+
+  function termScore(term, d){
+    const alts = expand(term); let best=0;
+    for(const w of d.words){
+      if(w===term) best=Math.max(best, d.titleWords.includes(w)?5:3);
+      else if(alts.has(w)) best=Math.max(best, d.titleWords.includes(w)?3:2);
+      else if(term.length>2 && w.startsWith(term)) best=Math.max(best,2);
+    }
+    return best;
+  }
+
+  const cats = [...new Set(data.map(d=>d.category))];
+  let activeCat = "All";
+  function renderChips(){
+    chips.innerHTML = ["All",...cats].map(c=>`<button class="tg-chip${c===activeCat?" on":""}" data-c="${c}">${c}</button>`).join("");
+  }
+  chips.addEventListener("click",e=>{const b=e.target.closest(".tg-chip"); if(!b) return; activeCat=b.dataset.c; renderChips(); render();});
+
+  const esc = s => s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  function highlight(title, terms){
+    if(!terms.length) return esc(title);
+    return title.split(/(\s+)/).map(tok=>{
+      const w=stem(norm(tok).trim()); if(!w) return esc(tok);
+      const hit = terms.some(t=>w===t||expand(t).has(w)||(t.length>2&&w.startsWith(t)));
+      return hit?`<mark>${esc(tok)}</mark>`:esc(tok);
+    }).join("");
+  }
+  const label = {doc:"DOC",sheet:"SHEET",link:"LINK",soon:"SOON"};
+  function item(d,terms){
+    const inner = `<span class="tg-badge ${d.type}">${label[d.type]}</span><span class="tg-t">${highlight(d.title,terms)}</span>`;
+    return d.url ? `<a class="tg-link" href="${esc(d.url)}" target="_blank" rel="noopener">${inner}</a>`
+                 : `<span class="tg-link pending" title="Link not added yet">${inner}</span>`;
+  }
+  function group(name, items, terms, extra){
+    return `<section class="tg-group"><h2>${esc(name)} <small>${items.length}</small></h2>${extra||""}<div class="tg-grid">${items.map(d=>item(d,terms)).join("")}</div></section>`;
+  }
+
+  function render(){
+    const raw = q.value.trim();
+    clear.style.display = raw ? "block" : "none"; kbd.style.display = raw ? "none" : "";
+    const terms = norm(raw).split(/\s+/).filter(w=>w && !STOP.has(w)).map(stem);
+    let pool = data.filter(d=>activeCat==="All"||d.category===activeCat);
+    let html="", count=0;
+
+    if(!terms.length){
+      cats.forEach(c=>{const it=pool.filter(d=>d.category===c); if(it.length){html+=group(c,it,[]);count+=it.length;}});
+      meta.innerHTML = `<b>${count}</b> guides${activeCat!=="All"?` in <b>${esc(activeCat)}</b>`:""}`;
+    } else {
+      const scored = pool.map(d=>{const s=terms.map(t=>termScore(t,d)); return {d, all:s.every(x=>x>0), hits:s.filter(x=>x>0).length, score:s.reduce((a,b)=>a+b,0)};}).filter(r=>r.hits>0);
+      const strong = scored.filter(r=>r.all).sort((a,b)=>b.score-a.score);
+      const related = scored.filter(r=>!r.all && r.hits/terms.length>=0.5).sort((a,b)=>b.hits-a.hits||b.score-a.score).slice(0,9);
+      if(strong.length){ html+=group("Best matches",strong.map(r=>r.d),terms); count+=strong.length; }
+      if(related.length){ html+=group(strong.length?"Related guides":"Closest matches",related.map(r=>r.d),terms); count+=related.length; }
+      meta.innerHTML = count ? `<b>${count}</b> result${count>1?"s":""} for “${esc(raw)}”` : "";
+    }
+    list.innerHTML = html;
+    empty.style.display = count ? "none" : "block";
+  }
+
+  q.addEventListener("input",render);
+  clear.addEventListener("click",()=>{q.value="";render();q.focus();});
+  document.addEventListener("keydown",e=>{ if(e.key==="/" && document.activeElement!==q){e.preventDefault();q.focus();} if(e.key==="Escape"&&document.activeElement===q){q.value="";render();} });
+  const urlQ = new URLSearchParams(location.search).get("q"); if(urlQ) q.value=urlQ;
+  renderChips(); render();
+})();
+</script>
+</body>
+</html>
