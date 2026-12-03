@@ -23,7 +23,7 @@ const TEAM_LINKS = [
 
   // ---------- Guest Posting & Link Building ----------
   { title: "How to find new guest posting domains", url: "", category: "Guest Posting & Link Building", tags: "sites websites prospects backlinks" },
-  { title: "How to find niche guest posting domains", url: "", category: "Guest Posting & Link Building", tags: "relevant industry sites websites" },
+  { title: "How to reach out to niche domains", url: "https://docs.google.com/document/d/1oJUw5Wq-e5NgVl3t_OAXwMcpUINVu6JD7SxS0ewQU1g/edit?tab=t.0", category: "Guest Posting & Link Building", tags: "outreach email contact pitch niche relevant sites" },
   { title: "How to check if a guest post domain is good", url: "", category: "Guest Posting & Link Building", tags: "quality DR traffic spam vet" },
   { title: "How to write a guest post outreach email", url: "", category: "Guest Posting & Link Building", tags: "pitch template contact" },
   { title: "How to get link insertions", url: "", category: "Guest Posting & Link Building", tags: "niche edit backlinks existing article" },
