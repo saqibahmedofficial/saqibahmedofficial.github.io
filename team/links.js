@@ -27,7 +27,6 @@ const TEAM_LINKS = [
   { title: "How to check if a guest post domain is good", url: "", category: "Guest Posting & Link Building", tags: "quality DR traffic spam vet" },
   { title: "How to write a guest post outreach email", url: "", category: "Guest Posting & Link Building", tags: "pitch template contact" },
   { title: "How to get link insertions", url: "", category: "Guest Posting & Link Building", tags: "niche edit backlinks existing article" },
-  { title: "Guest post domains tracker", url: "https://docs.google.com/spreadsheets/d/15_du0KzbwG_iGSfRUI6MQhxKV78BpKqiYcYulif-D6s/edit?usp=sharing", category: "Guest Posting & Link Building", tags: "list sheet published links" },
 
   // ---------- Keyword Research ----------
   { title: "How to do keyword research for a landing page", url: "", category: "Keyword Research", tags: "keywords find search volume" },
