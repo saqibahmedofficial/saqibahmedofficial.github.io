@@ -17,7 +17,7 @@ const MY_AI_LINKS = [
   { title: "AI Professional", url: "", category: "AI Professional", tags: "ai professional personal" },
 
   // ---------- Job ----------
-  { title: "LinkedIn Job Researcher", url: "", category: "Job", tags: "linkedin job researcher" },
+  { title: "LinkedIn Job Researcher", url: "https://docs.google.com/document/d/1p3jb_Xxu0iisBejaunIfHoX-BXWhfSPHRkmg0s6dzLs/edit?tab=t.f7xgu8f44fzj", category: "Job", tags: "linkedin job researcher" },
   { title: "Sheet", url: "", category: "Job", tags: "sheet spreadsheet job tracker" },
   { title: "Indeed Job Researcher", url: "", category: "Job", tags: "indeed job researcher" },
   { title: "Naukhri.com Job Researcher", url: "", category: "Job", tags: "naukhri naukri job researcher" },
